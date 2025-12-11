@@ -1,0 +1,123 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f4f6; 
+    color: #111827;           
+}
+
+
+.topbar {
+    background-color: lavender;   
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav a {
+    color: #e5e7eb;
+    text-decoration: none;
+    margin-left: 10px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.nav a.active,
+.nav a:hover {
+    background-color: lavender;
+    color: #ffffff;
+}
+
+/* Page layout */
+.page {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 10px;
+}
+
+/* Card container */
+.card {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+}
+
+.card h2 {
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+/* Tables */
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.info-table td,
+.info-table th {
+    padding: 6px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.info-table th {
+    text-align: left;
+    background-color: #e5e7eb;
+}
+
+/* Simple list */
+.list {
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+.list li {
+    margin-bottom: 4px;
+}
+
+/* Button */
+.btn {
+    margin-top: 10px;
+    padding: 6px 12px;
+    font-size: 14px;
+    border: none;
+    border-radius: 4px;
+    background-color: lavender;
+    color: white;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: lavender;
+}
+
+/* Hidden extra text */
+.more {
+    margin-top: 10px;
+    display: none;    /* jQuery will show/hide this */
+    font-size: 14px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    font-size: 12px;
+    color: #6b7280;
+    padding: 10px 0 15px;
+}
